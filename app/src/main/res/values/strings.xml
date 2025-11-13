@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitCoach AI</string>
+    <string name="workouts">Treningi</string>
+    <string name="progress">Postępy</string>
+    <string name="ai_coach">AI Coach</string>
+    <string name="add_workout">Dodaj trening</string>
+    <string name="exercise_name">Nazwa ćwiczenia</string>
+    <string name="sets">Serie</string>
+    <string name="reps">Powtórzenia</string>
+    <string name="weight">Ciężar (kg)</string>
+    <string name="save">Zapisz</string>
+    <string name="cancel">Anuluj</string>
+</resources>
